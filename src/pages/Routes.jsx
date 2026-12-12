@@ -4,6 +4,7 @@ import Frontend from './Frontend'
 import PageNotFound from '@/components/PageNotFound'
 import Auth from './Auth'
 import Dashboard from './Dashboard/Dashboard'
+import AI from './Dashboard/AI'
 
 const Index = () => {
     const token = localStorage.getItem('jwt')

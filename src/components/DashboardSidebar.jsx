@@ -6,7 +6,8 @@ import {
     CheckCircle,
     Settings,
     LogOut,
-    X
+    X,
+    ComputerIcon
 } from 'lucide-react'
 import { useAuth } from '@/context/AuthContext'
 
@@ -33,6 +34,11 @@ const DashboardSidebar = ({ isOpen, setIsOpen }) => {
             name: 'Settings',
             path: '/dashboard/settings',
             icon: Settings
+        },
+        {
+            name: 'AI mode',
+            path: '/dashboard/ai',
+            icon: ComputerIcon
         }
     ]
 
